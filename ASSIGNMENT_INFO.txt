@@ -1,0 +1,4 @@
+DCIT 324 Mobile Application Development
+Assignment 3: Product Catalogue with Props, State, and Navigation
+GitHub username: PKasamoah360
+Prepared as an Expo React Native project.

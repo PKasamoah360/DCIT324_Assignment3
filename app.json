@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "ShopEase Catalogue",
+    "slug": "dcit324-assignment3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F7F5"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
